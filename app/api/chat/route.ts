@@ -1,3 +1,13 @@
+/**
+ * Chat API Route
+ * 
+ * Streams devil's advocate responses from GPT-5-mini. Accepts messages and intensity level.
+ * System prompt defines three debate modes and structured response format (acknowledgment,
+ * counter-position, arguments, question). Handles streaming with abort support.
+ * 
+ * Recent Changes:
+ * - 2025-10: Switched to GPT-5-mini, added intensity-aware system prompts, initial greeting behavior
+ */
 import { openai } from '@ai-sdk/openai';
 import {
   consumeStream,

@@ -2,6 +2,34 @@
 
 This directory is exclusively for AI agent operations.
 
+## Design System Documentation
+
+**NEW**: Comprehensive design system documentation is now available:
+
+- **`design-system.md`** - Complete design system specification including colors, typography, spacing, shadows, components, and accessibility guidelines
+- **`component-guidelines.md`** - Practical implementation patterns, code examples, testing guidelines, and best practices
+- **`color-palette.md`** - Visual color reference with HSL/RGB/HEX values, usage guidelines, and accessibility notes
+- **`quick-reference.md`** - Fast lookup guide for common values, patterns, and component snippets
+- **`DESIGN-CHANGELOG.md`** - Version history and design system evolution tracking
+
+Use these documents when:
+- Creating new UI components
+- Modifying existing components
+- Ensuring design consistency
+- Implementing accessible features
+- Looking up color values or spacing
+
+## Testing Documentation
+
+- **`UAT.md`** - User Acceptance Testing script with 23 comprehensive test cases covering:
+  - Intensity level functionality (Mild, Moderate, Intense)
+  - Streaming behavior and stop functionality
+  - Error handling and edge cases
+  - Accessibility compliance (WCAG AA, keyboard nav, screen readers)
+  - Responsive design across devices
+  - Performance benchmarks
+  - Browser compatibility matrix
+
 ## Documentation
 
 - Refer to the `docs` folder for additional documents provided by the user.
