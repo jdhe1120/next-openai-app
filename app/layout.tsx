@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'AI SDK - Next.js OpenAI Examples',
-  description: 'Examples of using the AI SDK with Next.js and OpenAI.',
+  title: 'Devil\'s Advocate Chatbot',
+  description: 'A specialized chatbot designed to challenge your statements and beliefs with thoughtful counterarguments.',
 };
 
 export default function RootLayout({

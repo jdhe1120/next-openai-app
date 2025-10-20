@@ -19,23 +19,36 @@ export default function ChatInput({
         onSubmit(text);
         setText('');
       }}
+      className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-lg"
     >
-      <input
-        className="fixed bottom-0 w-full max-w-md p-2 mb-8 border border-gray-300 rounded shadow-xl"
-        placeholder="Say something..."
-        disabled={status !== 'ready'}
-        value={text}
-        onChange={e => setText(e.target.value)}
-      />
-      {stop && (status === 'streaming' || status === 'submitted') && (
-        <button
-          className="fixed bottom-0 w-full max-w-md p-2 mb-8 border border-gray-300 rounded shadow-xl"
-          type="submit"
-          onClick={stop}
-        >
-          Stop
-        </button>
-      )}
+      <div className="max-w-3xl mx-auto p-4">
+        <div className="flex gap-2 items-center">
+          <input
+            className="flex-1 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:bg-gray-100 disabled:cursor-not-allowed"
+            placeholder="Make a statement to be challenged..."
+            disabled={status !== 'ready'}
+            value={text}
+            onChange={e => setText(e.target.value)}
+          />
+          {stop && (status === 'streaming' || status === 'submitted') && (
+            <button
+              className="px-4 py-3 bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors font-medium"
+              type="button"
+              onClick={stop}
+            >
+              Stop
+            </button>
+          )}
+          {status === 'ready' && text.trim() && (
+            <button
+              className="px-4 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors font-medium"
+              type="submit"
+            >
+              Send
+            </button>
+          )}
+        </div>
+      </div>
     </form>
   );
 }
