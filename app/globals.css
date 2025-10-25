@@ -12,8 +12,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@source "../node_modules/streamdown/dist/index.js";
-
 @layer base {
   :root {
     /* Design System inspired by Finly UI */
